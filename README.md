@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Airbench ASCII Terminal Banner" width="820" />
+<img src="banner.gif" alt="Airbench Animated Terminal Banner" width="820" />
 
 <br/>
 
