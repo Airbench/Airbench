@@ -45,3 +45,10 @@ I'm a **Data Science Maker & Analyst** and **AI & Data Science Student** interes
 | Proje | Teknoloji | Açıklama | Durum |
 | :--- | :--- | :--- | :---: |
 | [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Sıfır DLL bağımlılıklı (~1.3 MB) yerel Windows 10/11 masaüstü çentik uygulaması: 10 modüler sekme, Dosya Rafı, Uygulama Kasası, Çoklu Motorlu Konsol ve anında EN/TR dil geçişi. | **v1.1.1 Yayında** |
+
+### Teknoloji Yığını
+- **Yapay Zeka & Veri Bilimi:** Python, Pandas, Scikit-learn, Veri Analitiği, Zaman Serisi Modelleme
+- **Siber Güvenlik:** Güvenlik Denetimi, Tersine Mühendislik, Steganografi, OSINT
+- **Sistem & Masaüstü:** Rust, Win32 API, Direct2D, PowerShell
+- **Mobil & Web:** Kotlin, Android SDK, FastAPI, Next.js, TypeScript
+- **Donanım & Gömülü Sistemler:** ESP32, Arduino (C/C++), KiCad Devre/PCB Şemaları, Sensörler & Telemetri
