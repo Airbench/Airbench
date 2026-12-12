@@ -62,4 +62,6 @@ I'm a **Data Science Maker & Analyst** and **AI & Data Science Student** interes
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Airbench/Airbench/output/github-contribution-grid-snake.svg" />
     <img alt="Airbench Contribution Snake" src="https://raw.githubusercontent.com/Airbench/Airbench/output/github-contribution-grid-snake-dark.svg" />
   </picture>
+  <br/>
+  <img alt="Airbench Live GitHub Activity Stats" src="https://raw.githubusercontent.com/Airbench/Airbench/output/stats.svg" width="840" />
 </div>
