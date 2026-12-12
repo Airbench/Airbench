@@ -1,11 +1,11 @@
 <div align="center">
 
-# Hi, I'm Airbench
+<img src="banner.svg" alt="Airbench ASCII Terminal Banner" width="820" />
 
-**Systems, Desktop, Mobile & Embedded Builder** · Rust · Kotlin · Python · ESP32 · KiCad
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Airbench-181717?style=for-the-badge&logo=github)](https://github.com/Airbench)
-![Focus](https://img.shields.io/badge/Focus-Native%20Tools%20%7C%20IoT%20%7C%20Mobile-6366F1?style=for-the-badge)
+[![GitHub](https://img.shields.io/badge/GitHub-Airbench-071933?style=for-the-badge&logo=github)](https://github.com/Airbench)
+![Focus](https://img.shields.io/badge/Focus-Native%20Tools%20%7C%20IoT%20%7C%20Mobile-00AEEF?style=for-the-badge)
 
 **[English](#english)** · **[Türkçe](#türkçe)**
 

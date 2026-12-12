@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="Airbench Terminal Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061428"/>
+      <stop offset="55%" stop-color="#0A2242"/>
+      <stop offset="100%" stop-color="#071933"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00AEEF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="22%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#00AEEF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00AEEF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="2" y="2" width="836" height="266" rx="16" fill="url(#bg)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="2" y="2" width="836" height="266" rx="16" fill="url(#glow)"/>
+
+  <!-- Top Bar -->
+  <circle cx="28" cy="24" r="5.5" fill="#00AEEF"/>
+  <circle cx="46" cy="24" r="5.5" fill="#F8FAFC" opacity="0.85"/>
+  <circle cx="64" cy="24" r="5.5" fill="#EAB308"/>
+  <text x="420" y="29" text-anchor="middle" fill="#7DD3FC" opacity="0.8" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="13">airbench@github — ~/workspace</text>
+  <line x1="18" y1="42" x2="822" y2="42" stroke="#00AEEF" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Left Side: Stylized Double-Headed Eagle + Airbench ASCII Art (Turkuaz / Beyaz / Altın) -->
+  <g font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="14" xml:space="preserve">
+    <text x="36" y="76"  fill="#EAB308">      _     /^\     _      </text>
+    <text x="36" y="95"  fill="#00AEEF">    &lt;(o)___/   \___(o)&gt;    </text>
+    <text x="36" y="114" fill="#F8FAFC">   /  /   /  A  \   \  \   </text>
+    <text x="36" y="133" fill="#00AEEF">  /  /   /  / \  \   \  \  </text>
+    <text x="36" y="152" fill="#F8FAFC"> /__/___/__/___\__\___\__\ </text>
+    <text x="36" y="171" fill="#00AEEF">    \  \   |___|   /  /    </text>
+    <text x="36" y="190" fill="#38BDF8">     \__\ /=====\ /__/     </text>
+    <text x="36" y="209" fill="#EAB308">         /_______\         </text>
+    <text x="36" y="236" fill="#7DD3FC" font-size="12" letter-spacing="3">      A I R B E N C H      </text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="312" y1="62" x2="312" y2="244" stroke="#00AEEF" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Right Side: Neofetch System Card -->
+  <g font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="14.5" xml:space="preserve">
+    <text x="342" y="76">
+      <tspan fill="#00AEEF" font-weight="bold">airbench</tspan><tspan fill="#F8FAFC">@</tspan><tspan fill="#EAB308" font-weight="bold">github</tspan>
+    </text>
+    <text x="342" y="95" fill="#00AEEF" opacity="0.65">───────────────────────────────────────────</text>
+
+    <text x="342" y="119">
+      <tspan fill="#00AEEF" font-weight="bold">Focus    </tspan><tspan fill="#64748B">:</tspan><tspan fill="#F8FAFC"> Native Desktop · Mobile · IoT &amp; ML</tspan>
+    </text>
+    <text x="342" y="143">
+      <tspan fill="#00AEEF" font-weight="bold">Stack    </tspan><tspan fill="#64748B">:</tspan><tspan fill="#F8FAFC"> Rust · Kotlin · Python · TypeScript</tspan>
+    </text>
+    <text x="342" y="167">
+      <tspan fill="#00AEEF" font-weight="bold">Hardware </tspan><tspan fill="#64748B">:</tspan><tspan fill="#F8FAFC"> ESP32 · Arduino · KiCad · Sensors</tspan>
+    </text>
+    <text x="342" y="191">
+      <tspan fill="#00AEEF" font-weight="bold">Flagship </tspan><tspan fill="#64748B">:</tspan><tspan fill="#EAB308" font-weight="bold"> AirNotch</tspan><tspan fill="#CBD5E1"> (~1.3 MB Rust + Win32)</tspan>
+    </text>
+    <text x="342" y="215">
+      <tspan fill="#00AEEF" font-weight="bold">Mode     </tspan><tspan fill="#64748B">:</tspan><tspan fill="#7DD3FC"> Zero-bloat engineering</tspan>
+    </text>
+
+    <!-- Color Palette Swatches (Atatürk Univ. Palette: Navy, Turkuaz, Ice Blue, White, Gold) -->
+    <rect x="342" y="232" width="24" height="10" rx="3" fill="#003366"/>
+    <rect x="372" y="232" width="24" height="10" rx="3" fill="#0077B6"/>
+    <rect x="402" y="232" width="24" height="10" rx="3" fill="#00AEEF"/>
+    <rect x="432" y="232" width="24" height="10" rx="3" fill="#7DD3FC"/>
+    <rect x="462" y="232" width="24" height="10" rx="3" fill="#F8FAFC"/>
+    <rect x="492" y="232" width="24" height="10" rx="3" fill="#EAB308"/>
+  </g>
+</svg>
