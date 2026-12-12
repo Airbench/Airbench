@@ -6,6 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Airbench-071933?style=for-the-badge&logo=github)](https://github.com/Airbench)
 ![Focus](https://img.shields.io/badge/Focus-Data%20Science%20%7C%20Cybersecurity%20%7C%20Native-00AEEF?style=for-the-badge)
+[![Discussions](https://img.shields.io/badge/Contact-Discussions-EAB308?style=for-the-badge&logo=github)](https://github.com/Airbench/AirNotch/discussions)
 
 **[English](#english)** · **[Türkçe](#türkçe)**
 
@@ -52,3 +53,13 @@ I'm a **Data Science Maker & Analyst** and **AI & Data Science Student** interes
 - **Sistem & Masaüstü:** Rust, Win32 API, Direct2D, PowerShell
 - **Mobil & Web:** Kotlin, Android SDK, FastAPI, Next.js, TypeScript
 - **Donanım & Gömülü Sistemler:** ESP32, Arduino (C/C++), KiCad Devre/PCB Şemaları, Sensörler & Telemetri
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Airbench/Airbench/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Airbench/Airbench/output/github-contribution-grid-snake.svg" />
+    <img alt="Airbench Contribution Snake" src="https://raw.githubusercontent.com/Airbench/Airbench/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
