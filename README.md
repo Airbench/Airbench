@@ -24,7 +24,6 @@ I focus on **low-overhead native applications**, **mobile input/hardware bridges
 | Project | Stack | Description | Status |
 | :--- | :--- | :--- | :---: |
 | [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Ultra-lightweight (~1.3 MB, zero DLL deps) native Windows 10/11 desktop notch & floating island with 10 modular tabs, File Shelf, App Vault, Multi-Engine Console, and bilingual EN/TR UI. | **v1.1.1 Released** |
-| [**Industrial Fire Prediction (KiCad)**](https://github.com/Airbench/industrial-fire-prediction-kicad) | `KiCad` `ESP32` `BME688` `MLX90614` | Complete multi-sensor hardware schematics, factory deployment topology, and 34-part BOM for electrical & gas fire early-warning with active relay mitigation. | **Published** |
 | [**Industrial IoT & ML Early Warning**](https://github.com/Airbench/industrial-iot-early-warning) | `ESP32` `FastAPI` `Scikit-learn` `Next.js` | Full-stack predictive early warning architecture detecting industrial gas/particulate hazards (CO, CH₄, Temp, PM2.5) before critical limits are breached. | **Active WIP** |
 
 ### Tech Stack
@@ -47,5 +46,4 @@ I focus on **low-overhead native applications**, **mobile input/hardware bridges
 | Proje | Teknoloji | Açıklama | Durum |
 | :--- | :--- | :--- | :---: |
 | [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Sıfır DLL bağımlılıklı (~1.3 MB) yerel Windows 10/11 masaüstü çentik uygulaması: 10 modüler sekme, Dosya Rafı, Uygulama Kasası, Çoklu Motorlu Konsol ve anında EN/TR dil geçişi. | **v1.1.1 Yayında** |
-| [**Endüstriyel Yangın Tahmin Donanımı (KiCad)**](https://github.com/Airbench/industrial-fire-prediction-kicad) | `KiCad` `ESP32` `BME688` `MLX90614` | Elektriksel ve gaz kaynaklı yangın riskleri için çoklu sensörlü KiCad devre şemaları, fabrika yerleşim topolojisi ve 34 kalemlik BOM listesi. | **Yayında** |
 | [**Industrial IoT & ML Early Warning**](https://github.com/Airbench/industrial-iot-early-warning) | `ESP32` `FastAPI` `Scikit-learn` `Next.js` | Endüstriyel tesislerde CO, Metan (CH₄), Sıcaklık ve PM2.5 risklerini eşik aşılmadan önce tahmin eden IoT + ML erken uyarım mimarisi. | **Aktif Geliştirme** |
