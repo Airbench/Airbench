@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="banner_v2.gif" alt="Airbench Animated Terminal Banner" width="820" />
+<img src="banner_v3.gif" alt="Airbench Animated Terminal Banner" width="820" />
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Airbench-071933?style=for-the-badge&logo=github)](https://github.com/Airbench)
-![Focus](https://img.shields.io/badge/Focus-Native%20Tools%20%7C%20IoT%20%7C%20Mobile-00AEEF?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Data%20Science%20%7C%20Cybersecurity%20%7C%20Native-00AEEF?style=for-the-badge)
 
 **[English](#english)** · **[Türkçe](#türkçe)**
 
@@ -17,7 +17,7 @@
 ## English
 
 ### What I Build
-I focus on **low-overhead native applications**, **mobile input/hardware bridges**, and **IoT + Machine Learning embedded systems**—preferring zero-dependency performance and clean system architecture over bloated wrappers.
+I'm a **Data Science Maker & Analyst** and **AI & Data Science Student** interested in **cybersecurity**, **low-overhead native applications**, and **IoT + Machine Learning embedded systems**—focusing on clean architecture and hands-on engineering.
 
 ### Featured Projects
 
@@ -26,10 +26,10 @@ I focus on **low-overhead native applications**, **mobile input/hardware bridges
 | [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Ultra-lightweight (~1.3 MB, zero DLL deps) native Windows 10/11 desktop notch & floating island with 10 modular tabs, File Shelf, App Vault, Multi-Engine Console, and bilingual EN/TR UI. | **v1.1.1 Released** |
 
 ### Tech Stack
+- **AI & Data Science:** Python, Pandas, Scikit-learn, Data Analytics, Time-Series Modeling
+- **Cybersecurity:** Security Auditing, Reverse Engineering, Steganography, OSINT
 - **Systems & Desktop:** Rust, Win32 API, Direct2D, PowerShell
-- **Mobile:** Kotlin, Android SDK, Accessibility / Multi-Touch, USB HID
-- **Backend & AI:** Python, FastAPI, SQLAlchemy, Scikit-learn, Pandas
-- **Web:** Next.js, React, TypeScript, Tailwind CSS
+- **Mobile & Web:** Kotlin, Android SDK, FastAPI, Next.js, TypeScript
 - **Hardware & Embedded:** ESP32, Arduino (C/C++), KiCad PCB/Schematics, Sensors & Telemetry
 
 ---
@@ -38,7 +38,7 @@ I focus on **low-overhead native applications**, **mobile input/hardware bridges
 ## Türkçe
 
 ### Neler Geliştiriyorum?
-Şişkin ara katmanlar yerine **düşük kaynak tüketen yerel (native) masaüstü araçları**, **mobil donanım/giriş köprüleri** ve **IoT + Makine Öğrenmesi tabanlı gömülü sistemler** geliştiriyorum.
+**Veri Bilimi Üreticisi & Analisti** ve **Yapay Zeka & Veri Bilimi öğrencisi** olarak; **siber güvenlik**, **düşük kaynak tüketen yerel (native) masaüstü araçları** ve **IoT + Makine Öğrenmesi tabanlı gömülü sistemler** üzerine çalışıyorum.
 
 ### Öne Çıkan Projeler
 
