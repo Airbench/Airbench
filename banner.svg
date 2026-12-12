@@ -10,8 +10,13 @@
       <stop offset="50%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#EAB308"/>
     </linearGradient>
-    <radialGradient id="glow" cx="22%" cy="52%" r="36%">
-      <stop offset="0%" stop-color="#00AEEF" stop-opacity="0.22"/>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00AEEF"/>
+      <stop offset="65%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="52%" r="34%">
+      <stop offset="0%" stop-color="#00AEEF" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#00AEEF" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -24,20 +29,20 @@
   <circle cx="28" cy="24" r="5.5" fill="#00AEEF"/>
   <circle cx="46" cy="24" r="5.5" fill="#F8FAFC" opacity="0.85"/>
   <circle cx="64" cy="24" r="5.5" fill="#EAB308"/>
-  <text x="420" y="29" text-anchor="middle" fill="#7DD3FC" opacity="0.8" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="13">airbench@github — ~/workspace</text>
+  <text x="420" y="29" text-anchor="middle" fill="#7DD3FC" opacity="0.82" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="13">airbench@github — ~/workspace</text>
   <line x1="18" y1="42" x2="822" y2="42" stroke="#00AEEF" stroke-opacity="0.22" stroke-width="1"/>
 
-  <!-- Left Side: Stylized Double-Headed Eagle + Airbench ASCII Art (Turkuaz / Beyaz / Altın) -->
-  <g font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="14" xml:space="preserve">
-    <text x="36" y="76"  fill="#EAB308">      _     /^\     _      </text>
-    <text x="36" y="95"  fill="#00AEEF">    &lt;(o)___/   \___(o)&gt;    </text>
-    <text x="36" y="114" fill="#F8FAFC">   /  /   /  A  \   \  \   </text>
-    <text x="36" y="133" fill="#00AEEF">  /  /   /  / \  \   \  \  </text>
-    <text x="36" y="152" fill="#F8FAFC"> /__/___/__/___\__\___\__\ </text>
-    <text x="36" y="171" fill="#00AEEF">    \  \   |___|   /  /    </text>
-    <text x="36" y="190" fill="#38BDF8">     \__\ /=====\ /__/     </text>
-    <text x="36" y="209" fill="#EAB308">         /_______\         </text>
-    <text x="36" y="236" fill="#7DD3FC" font-size="12" letter-spacing="3">      A I R B E N C H      </text>
+  <!-- Left Side: Crisp Neofetch-style Unicode Block Airbench Emblem -->
+  <g font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="16" text-anchor="middle" xml:space="preserve">
+    <text x="164" y="82"  fill="#F8FAFC">      ▄████▄      </text>
+    <text x="164" y="99"  fill="#F8FAFC">     ████████     </text>
+    <text x="164" y="116" fill="#F8FAFC">    ████▀▀████    </text>
+    <text x="164" y="133" fill="#F8FAFC">   ████▀  ▀████   </text>
+    <text x="164" y="150" fill="#E2E8F0">  ████▀    ▀████  </text>
+    <text x="164" y="167" fill="#CBD5E1"> ▀▀▀▀        ▀▀▀▀ </text>
+    <text x="164" y="186" fill="url(#barGrad)"> ████████████████ </text>
+    <text x="164" y="203" fill="url(#barGrad)">████▀▀      ▀▀████</text>
+    <text x="164" y="236" fill="#7DD3FC" font-size="12.5" letter-spacing="4">AIRBENCH</text>
   </g>
 
   <!-- Vertical Divider -->
