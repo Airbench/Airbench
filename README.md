@@ -24,7 +24,7 @@ I'm a **Data Science Maker & Analyst** and **AI & Data Science Student** interes
 
 | Project | Stack | Description | Status |
 | :--- | :--- | :--- | :---: |
-| [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Ultra-lightweight (~1.3 MB, zero DLL deps) native Windows 10/11 desktop notch & floating island with 10 modular tabs, File Shelf, App Vault, Multi-Engine Console, and bilingual EN/TR UI. | **v1.6.1 Released** |
+| [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Ultra-lightweight (~1.3 MB, zero DLL deps) native Windows 10/11 desktop notch & floating island with 10 modular tabs, File Shelf, App Vault, Multi-Engine Console, and bilingual EN/TR UI. | **v1.7.0 Released** |
 
 ### Tech Stack
 - **AI & Data Science:** Python, Pandas, Scikit-learn, Data Analytics, Time-Series Modeling
@@ -45,7 +45,7 @@ I'm a **Data Science Maker & Analyst** and **AI & Data Science Student** interes
 
 | Proje | Teknoloji | Açıklama | Durum |
 | :--- | :--- | :--- | :---: |
-| [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Sıfır DLL bağımlılıklı (~1.3 MB) yerel Windows 10/11 masaüstü çentik uygulaması: 10 modüler sekme, Dosya Rafı, Uygulama Kasası, Çoklu Motorlu Konsol ve anında EN/TR dil geçişi. | **v1.6.1 Yayında** |
+| [**AirNotch**](https://github.com/Airbench/AirNotch) | `Rust` `Win32` `Direct2D` | Sıfır DLL bağımlılıklı (~1.3 MB) yerel Windows 10/11 masaüstü çentik uygulaması: 10 modüler sekme, Dosya Rafı, Uygulama Kasası, Çoklu Motorlu Konsol ve anında EN/TR dil geçişi. | **v1.7.0 Yayında** |
 
 ### Teknoloji Yığını
 - **Yapay Zeka & Veri Bilimi:** Python, Pandas, Scikit-learn, Veri Analitiği, Zaman Serisi Modelleme
