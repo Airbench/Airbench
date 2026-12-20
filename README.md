@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="assets/banner.svg" alt="Airbench Profile Banner" width="860" />
+<img src="assets/banner-v2.svg" alt="Airbench Profile Banner" width="860" />
 
 <br/>
 
