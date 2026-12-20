@@ -75,24 +75,18 @@
     .spin-ccw { animation: spinCCW 16s linear infinite; }
     .float-a { animation: floatY 4.2s ease-in-out infinite; }
     .breathe { animation: breatheGlow 4s ease-in-out infinite; }
-    .bar-eq-1 { animation: eq1 1.6s ease-in-out infinite; transform-origin: center bottom; }
-    .bar-eq-2 { animation: eq2 1.2s ease-in-out infinite; transform-origin: center bottom; }
-    .bar-eq-3 { animation: eq3 1.9s ease-in-out infinite; transform-origin: center bottom; }
-    .bar-eq-4 { animation: eq2 1.4s ease-in-out infinite; transform-origin: center bottom; }
+    .bar-eq-1, .bar-eq-2, .bar-eq-3, .bar-eq-4 { opacity: 0.92; }
 
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes livePulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     @keyframes fadeSlide {
-      from { opacity: 0; transform: translateX(-8px); }
-      to { opacity: 1; transform: translateX(0); }
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
     @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
     @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
     @keyframes breatheGlow { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
-    @keyframes eq1 { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
-    @keyframes eq2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
-    @keyframes eq3 { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
   </style>
 
   <!-- Outer Card -->
@@ -188,12 +182,24 @@
       <tspan fill="#38BDF8">airbench</tspan><tspan fill="#64748B">@</tspan><tspan fill="#EAB308">github</tspan>
     </text>
 
-    <!-- Mini Live Telemetry Equalizer -->
-    <g transform="translate(502, -12)">
-      <rect x="0" y="0" width="3.5" height="14" rx="1.75" fill="#00AEEF" class="bar-eq-1"/>
-      <rect x="7" y="0" width="3.5" height="14" rx="1.75" fill="#38BDF8" class="bar-eq-2"/>
-      <rect x="14" y="0" width="3.5" height="14" rx="1.75" fill="#EAB308" class="bar-eq-3"/>
-      <rect x="21" y="0" width="3.5" height="14" rx="1.75" fill="#34D399" class="bar-eq-4"/>
+    <!-- Mini Live Telemetry Equalizer (pure SMIL, zero transform drift) -->
+    <g transform="translate(502, -13)">
+      <rect x="0" y="6" width="3.5" height="8" rx="1.75" fill="#00AEEF">
+        <animate attributeName="y" values="8;1;8" dur="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="6;13;6" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="7" y="2" width="3.5" height="12" rx="1.75" fill="#38BDF8">
+        <animate attributeName="y" values="1;9;1" dur="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="13;5;13" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="5" width="3.5" height="9" rx="1.75" fill="#EAB308">
+        <animate attributeName="y" values="7;0;7" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="7;14;7" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="21" y="3" width="3.5" height="11" rx="1.75" fill="#34D399">
+        <animate attributeName="y" values="2;8;2" dur="1.35s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="12;6;12" dur="1.35s" repeatCount="indefinite"/>
+      </rect>
     </g>
 
     <!-- Animated Gradient Underline -->
@@ -233,14 +239,14 @@
         <tspan fill="#34D399">Shipping zero-bloat tools &amp; predictive systems</tspan>
       </text>
 
-      <!-- Clean Bottom Prompt Line (zero overlap with text) -->
-      <g transform="translate(0, 174)" class="row r6">
-        <text x="0" y="0" font-size="12.5">
+      <!-- Clean Bottom Prompt Line (explicit coordinates, zero transform conflict) -->
+      <g class="row r6">
+        <text x="0" y="176" font-size="12.5">
           <tspan fill="#38BDF8">❯</tspan>
           <tspan fill="#64748B"> ~/workspace </tspan>
           <tspan fill="#94A3B8">./build.sh --release</tspan>
         </text>
-        <rect x="274" y="-11.5" width="8" height="14" rx="1.5" fill="#00AEEF" class="cursor"/>
+        <rect x="274" y="164.5" width="8" height="14" rx="1.5" fill="#00AEEF" class="cursor"/>
       </g>
     </g>
   </g>
