@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Update Profile Stats
 
 on:
   schedule:
@@ -20,22 +20,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate dark & light contribution snakes
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300AEEF&color_dots=%230d1b2a,%23003366,%230077b6,%2300aeef,%23eab308
-
-      - name: Generate live activity & language stats SVG
+      - name: Generate live activity & release stats SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: ${{ github.repository_owner }}
+          FLAGSHIP_REPO: AirNotch
           STATS_OUT: dist/stats.svg
         run: python3 scripts/generate_stats.py
 
-      - name: Push snake & stats SVGs to output branch
+      - name: Push stats SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
