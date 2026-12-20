@@ -4,9 +4,9 @@
 
 <br/>
 
-[![Atatürk University](https://img.shields.io/badge/Atatürk%20University-Data%20Science%20%26%20Analytics-091D38?style=for-the-badge&logo=academia&logoColor=38BDF8)](https://github.com/Airbench)
+[![Atatürk University](https://img.shields.io/badge/Atatürk%20Univ.-Data%20Science-091D38?style=for-the-badge&logo=academia&logoColor=38BDF8)](https://github.com/Airbench)
 [![AirNotch Latest](https://img.shields.io/github/v/release/Airbench/AirNotch?label=AirNotch&color=EAB308&style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Airbench/AirNotch/releases/latest)
-[![Portfolio](https://img.shields.io/badge/Portfolio-airbench.github.io-00AEEF?style=for-the-badge&logo=githubpages&logoColor=white)](https://airbench.github.io)
+[![Portfolio](https://img.shields.io/badge/Site-airbench.github.io-00AEEF?style=for-the-badge&logo=githubpages&logoColor=white)](https://airbench.github.io)
 
 </div>
 
