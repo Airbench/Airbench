@@ -68,6 +68,7 @@ Merhaba, ben **Kaan Arda Göğdemir** (`Airbench`). **Atatürk Üniversitesi · 
 
 <div align="center">
 
+[![Email](https://img.shields.io/badge/Email-gogdemirkaan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gogdemirkaan@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaan-arda-g%C3%B6%C4%9Fdemir/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Kaan_Arda_G%C3%B6%C4%9Fdemir)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/677535046068076620)
