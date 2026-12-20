@@ -7,6 +7,7 @@
 [![Atatürk University](https://img.shields.io/badge/Atatürk%20Univ.-Data%20Science-091D38?style=for-the-badge&logo=academia&logoColor=38BDF8)](https://github.com/Airbench)
 [![AirNotch Latest](https://img.shields.io/github/v/release/Airbench/AirNotch?label=AirNotch&color=EAB308&style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Airbench/AirNotch/releases/latest)
 [![Portfolio](https://img.shields.io/badge/Site-airbench.github.io-00AEEF?style=for-the-badge&logo=githubpages&logoColor=white)](https://airbench.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaan%20Arda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaan-arda-g%C3%B6%C4%9Fdemir/)
 
 </div>
 
@@ -14,16 +15,16 @@
 
 ### About Me
 
-I'm a **Data Science & Analytics** student at **Atatürk University**, building **low-overhead native desktop software**, **IoT + Machine Learning predictive systems**, and exploring **cybersecurity & reverse engineering**. I care about clean architecture, zero-bloat engineering, and turning ideas into shipped tools.
+Hi, I'm **Kaan Arda Göğdemir** (`Airbench`) — a **Data Science & Analytics** student at **Atatürk University**, building **low-overhead native desktop software**, **IoT + Machine Learning predictive systems**, and exploring **cybersecurity & reverse engineering**. I care about clean architecture, zero-bloat engineering, and turning ideas into shipped tools.
 
 <details>
 <summary>🇹🇷 <b>Türkçe Özet</b> (Genişletmek için tıkla)</summary>
 <br/>
 
-**Atatürk Üniversitesi · Veri Bilimi ve Analitiği** öğrencisiyim. Düşük kaynak tüketen **yerel (native) masaüstü araçları**, **IoT + Makine Öğrenmesi tabanlı erken uyarı sistemleri** ve **siber güvenlik / tersine mühendislik** üzerine çalışıyorum. Gereksiz bağımlılıklardan uzak, temiz mimarili ve gerçek dünyada çalışan ürünler geliştirmeye odaklanıyorum.
+Merhaba, ben **Kaan Arda Göğdemir** (`Airbench`). **Atatürk Üniversitesi · Veri Bilimi ve Analitiği** öğrencisiyim. Düşük kaynak tüketen **yerel (native) masaüstü araçları**, **IoT + Makine Öğrenmesi tabanlı erken uyarı sistemleri** ve **siber güvenlik / tersine mühendislik** üzerine çalışıyorum.
 
 - **Amiral Gemisi (Açık Kaynak):** [**AirNotch**](https://github.com/Airbench/AirNotch) — Rust + Win32 + Direct2D ile sıfırdan geliştirilen ~1.4 MB Windows 10/11 masaüstü çentik ve yüzen ada uygulaması.
-- **Özel / Geliştirme Aşamasındaki Projeler:** Endüstriyel erken uyarı için ESP32 + KiCad donanım tasarımı ve FastAPI + Scikit-learn + Next.js tabanlı IoT/ML tahmin platformu.
+- **Özel / Ar-Ge Projeleri:** Endüstriyel erken uyarı için ESP32 + KiCad donanım tasarımı ve FastAPI + Scikit-learn + Next.js tabanlı IoT/ML tahmin platformu.
 
 </details>
 
@@ -60,6 +61,21 @@ I'm a **Data Science & Analytics** student at **Atatürk University**, building 
 | **Systems & Native** | Rust · Win32 API · Direct2D · PowerShell |
 | **Embedded & IoT** | ESP32 · Arduino (C/C++) · KiCad PCB/Schematics · Sensor Telemetry |
 | **Security & Web** | Security Auditing · Reverse Engineering · OSINT · FastAPI · Next.js · TypeScript |
+
+---
+
+### Connect & Socials
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaan-arda-g%C3%B6%C4%9Fdemir/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Kaan_Arda_G%C3%B6%C4%9Fdemir)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/677535046068076620)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kaan_arda_gogdemir)
+[![MyAnimeList](https://img.shields.io/badge/MyAnimeList-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/Airbench)
+[![OpenAnime](https://img.shields.io/badge/OpenAnime-0F172A?style=for-the-badge&logo=anilist&logoColor=38BDF8)](https://openani.me/profile/7280146407321768424)
+
+</div>
 
 ---
 
