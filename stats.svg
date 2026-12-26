@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="178" viewBox="0 0 860 178" role="img" aria-label="Airbench Live GitHub Stats">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051122"/>
+      <stop offset="55%" stop-color="#091D38"/>
+      <stop offset="100%" stop-color="#06152B"/>
+    </linearGradient>
+    <linearGradient id="srim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00AEEF"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Cascadia Code', Consolas, 'Segoe UI', monospace; }
+  </style>
+  <rect x="2" y="2" width="856" height="174" rx="14" fill="url(#sbg)" stroke="url(#srim)" stroke-width="1.5"/>
+  <rect x="24" y="22" width="191" height="82" rx="11" fill="#081C36" stroke="#00AEEF" stroke-opacity="0.24" stroke-width="1"/><text x="38" y="42" fill="#7DD3FC" font-size="10.5" font-weight="bold" letter-spacing="1.2">CONTRIBUTIONS</text><text x="38" y="74" fill="#F8FAFC" font-size="25" font-weight="bold">143</text><text x="38" y="93" fill="#94A3B8" font-size="10.5">Past 12 months</text><rect x="231" y="22" width="191" height="82" rx="11" fill="#081C36" stroke="#00AEEF" stroke-opacity="0.24" stroke-width="1"/><text x="245" y="42" fill="#7DD3FC" font-size="10.5" font-weight="bold" letter-spacing="1.2">AIRNOTCH</text><text x="245" y="74" fill="#EAB308" font-size="25" font-weight="bold">v2.3.0</text><text x="245" y="93" fill="#94A3B8" font-size="10.5">Latest shipped release</text><rect x="438" y="22" width="191" height="82" rx="11" fill="#081C36" stroke="#00AEEF" stroke-opacity="0.24" stroke-width="1"/><text x="452" y="42" fill="#7DD3FC" font-size="10.5" font-weight="bold" letter-spacing="1.2">RELEASES</text><text x="452" y="74" fill="#00AEEF" font-size="25" font-weight="bold">35</text><text x="452" y="93" fill="#94A3B8" font-size="10.5">Published versions</text><rect x="645" y="22" width="191" height="82" rx="11" fill="#081C36" stroke="#00AEEF" stroke-opacity="0.24" stroke-width="1"/><text x="659" y="42" fill="#7DD3FC" font-size="10.5" font-weight="bold" letter-spacing="1.2">PRIMARY LANG</text><text x="659" y="74" fill="#38BDF8" font-size="25" font-weight="bold">Rust</text><text x="659" y="93" fill="#94A3B8" font-size="10.5">Public codebase focus</text>
+  <clipPath id="barClip"><rect x="24" y="122" width="812" height="10" rx="5"/></clipPath><rect x="24" y="122" width="812" height="10" rx="5" fill="#0D2545"/><g clip-path="url(#barClip)"><rect x="24.0" y="122" width="787.7" height="10" fill="#dea584"/><rect x="811.7" y="122" width="8.5" height="10" fill="#e34c26"/><rect x="820.2" y="122" width="6.8" height="10" fill="#663399"/><rect x="827.0" y="122" width="5.2" height="10" fill="#f1e05a"/><rect x="832.3" y="122" width="5.0" height="10" fill="#3572A5"/></g>
+  <circle cx="29" cy="151" r="4.2" fill="#dea584"/><text x="38" y="155" fill="#E2E8F0" font-size="11.5">Rust 97.0%</text><circle cx="141" cy="151" r="4.2" fill="#e34c26"/><text x="150" y="155" fill="#E2E8F0" font-size="11.5">HTML 1.0%</text><circle cx="253" cy="151" r="4.2" fill="#663399"/><text x="262" y="155" fill="#E2E8F0" font-size="11.5">CSS 0.8%</text><circle cx="365" cy="151" r="4.2" fill="#f1e05a"/><text x="374" y="155" fill="#E2E8F0" font-size="11.5">JavaScript 0.6%</text><circle cx="509" cy="151" r="4.2" fill="#3572A5"/><text x="518" y="155" fill="#E2E8F0" font-size="11.5">Python 0.5%</text>
+  <text x="836" y="155" text-anchor="end" fill="#64748B" font-size="10.5">Auto-updated · 2026-12-26</text>
+</svg>
